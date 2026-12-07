@@ -3555,8 +3555,8 @@
         },
         {
           "type": "internal",
-          "id": "Elsa.Workflows.Runtime.Core",
-          "path": "essentials/src/Workflows/Runtime/Core/Elsa.Workflows.Runtime.Core.csproj"
+          "id": "Elsa.Persistence.Core",
+          "path": "essentials/src/Persistence/Core/Elsa.Persistence.Core.csproj"
         },
         {
           "type": "external",
@@ -3720,8 +3720,8 @@
         },
         {
           "type": "internal",
-          "id": "Elsa.Workflows.Runtime.Core",
-          "path": "essentials/src/Workflows/Runtime/Core/Elsa.Workflows.Runtime.Core.csproj"
+          "id": "Elsa.Persistence.Core",
+          "path": "essentials/src/Persistence/Core/Elsa.Persistence.Core.csproj"
         },
         {
           "type": "external",
@@ -4021,13 +4021,13 @@
         },
         {
           "type": "internal",
-          "id": "Elsa.Persistence.EntityFramework",
-          "path": "essentials/src/Persistence/EntityFramework/Elsa.Persistence.EntityFramework.csproj"
+          "id": "Elsa.Persistence.Core",
+          "path": "essentials/src/Persistence/Core/Elsa.Persistence.Core.csproj"
         },
         {
           "type": "internal",
-          "id": "Elsa.Workflows.Runtime.Core",
-          "path": "essentials/src/Workflows/Runtime/Core/Elsa.Workflows.Runtime.Core.csproj"
+          "id": "Elsa.Persistence.EntityFramework",
+          "path": "essentials/src/Persistence/EntityFramework/Elsa.Persistence.EntityFramework.csproj"
         },
         {
           "type": "external",
@@ -4749,7 +4749,13 @@
       "packable": true,
       "package_id": "Elsa.Persistence.Core",
       "line": "B",
-      "edges": []
+      "edges": [
+        {
+          "type": "external",
+          "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "version": "10.0.12"
+        }
+      ]
     },
     {
       "path": "essentials/src/Persistence/EntityFramework/Elsa.Persistence.EntityFramework.csproj",
@@ -7020,6 +7026,11 @@
           "type": "internal",
           "id": "Elsa.Workflows.Publishing.Releases.Core",
           "path": "essentials/src/Workflows/Publishing/Releases/Core/Elsa.Workflows.Publishing.Releases.Core.csproj"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "Microsoft.Extensions.DependencyInjection.Abstractions",
+          "version": "10.0.12"
         }
       ]
     },
@@ -7580,6 +7591,11 @@
         },
         {
           "type": "internal",
+          "id": "Elsa.Persistence.Core",
+          "path": "essentials/src/Persistence/Core/Elsa.Persistence.Core.csproj"
+        },
+        {
+          "type": "internal",
           "id": "Elsa.Primitives",
           "path": "essentials/src/Primitives/Primitives/Elsa.Primitives.csproj"
         },
@@ -7913,6 +7929,115 @@
       "edges": [
         {
           "type": "internal",
+          "id": "Elsa.Workflows.Runtime.KernelApi",
+          "path": "essentials/src/Workflows/Runtime/KernelApi/Elsa.Workflows.Runtime.KernelApi.csproj"
+        },
+        {
+          "type": "internal",
+          "id": "Elsa.Workflows.Runtime.KernelInProcessHosting",
+          "path": "essentials/src/Workflows/Runtime/KernelInProcessHosting/Elsa.Workflows.Runtime.KernelInProcessHosting.csproj"
+        },
+        {
+          "type": "external",
+          "id": "CShells.Abstractions",
+          "version": "0.0.31"
+        },
+        {
+          "type": "external",
+          "id": "CShells.AspNetCore.Abstractions",
+          "version": "0.0.31"
+        },
+        {
+          "type": "external",
+          "id": "Elsa.Specifications.PackageManifest.Generator",
+          "version": "0.0.1-preview.8"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "CShells",
+          "version": "0.0.31"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "Cronos",
+          "version": "0.13.0"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "Microsoft.Data.SqlClient",
+          "version": "7.0.2"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "Microsoft.EntityFrameworkCore",
+          "version": "10.0.10"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "Microsoft.EntityFrameworkCore.Relational",
+          "version": "10.0.10"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "Microsoft.EntityFrameworkCore.SqlServer",
+          "version": "10.0.10"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "Microsoft.EntityFrameworkCore.Sqlite",
+          "version": "10.0.10"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "MySql.Data",
+          "version": "26.7.0"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "MySql.EntityFrameworkCore",
+          "version": "10.0.9"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "Npgsql",
+          "version": "10.0.3"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "Npgsql.EntityFrameworkCore.PostgreSQL",
+          "version": "10.0.0"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "SQLitePCLRaw.bundle_e_sqlite3",
+          "version": "3.0.3"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "System.Security.Cryptography.Pkcs",
+          "version": "9.0.21"
+        },
+        {
+          "type": "pinned-transitive",
+          "id": "ValenceWorks.MinimalEndpoints",
+          "version": "1.0.0"
+        }
+      ]
+    },
+    {
+      "path": "essentials/src/Workflows/Runtime/KernelInProcessHosting/Elsa.Workflows.Runtime.KernelInProcessHosting.csproj",
+      "name": "Elsa.Workflows.Runtime.KernelInProcessHosting",
+      "kind": "source",
+      "domain": "Elsa.Workflows",
+      "sub_domain": "Runtime.KernelInProcessHosting",
+      "role": "feature/implementation",
+      "declared_target_framework": null,
+      "packable": true,
+      "package_id": "Elsa.Workflows.Runtime.KernelInProcessHosting",
+      "line": "B",
+      "edges": [
+        {
+          "type": "internal",
           "id": "Elsa.ActorFoundation.BuiltIn.PostgreSql",
           "path": "essentials/src/ActorFoundation/BuiltIn/PostgreSql/Elsa.ActorFoundation.BuiltIn.PostgreSql.csproj"
         },
@@ -7928,11 +8053,6 @@
         },
         {
           "type": "internal",
-          "id": "Elsa.Api.AspNetCore",
-          "path": "essentials/src/Api/AspNetCore/Elsa.Api.AspNetCore.csproj"
-        },
-        {
-          "type": "internal",
           "id": "Elsa.Expressions.JavaScript.Core",
           "path": "essentials/src/Expressions/JavaScript/Core/Elsa.Expressions.JavaScript.Core.csproj"
         },
@@ -7945,16 +8065,6 @@
           "type": "internal",
           "id": "Elsa.Persistence.EntityFramework",
           "path": "essentials/src/Persistence/EntityFramework/Elsa.Persistence.EntityFramework.csproj"
-        },
-        {
-          "type": "internal",
-          "id": "Elsa.Workflows.Runtime.Api.Http",
-          "path": "essentials/src/Workflows/Runtime/Api/Http/Elsa.Workflows.Runtime.Api.Http.csproj"
-        },
-        {
-          "type": "internal",
-          "id": "Elsa.Workflows.Runtime.KernelApi",
-          "path": "essentials/src/Workflows/Runtime/KernelApi/Elsa.Workflows.Runtime.KernelApi.csproj"
         },
         {
           "type": "internal",
@@ -7974,11 +8084,6 @@
         {
           "type": "external",
           "id": "CShells.Abstractions",
-          "version": "0.0.31"
-        },
-        {
-          "type": "external",
-          "id": "CShells.AspNetCore.Abstractions",
           "version": "0.0.31"
         },
         {
@@ -8050,11 +8155,6 @@
           "type": "pinned-transitive",
           "id": "System.Security.Cryptography.Pkcs",
           "version": "9.0.21"
-        },
-        {
-          "type": "pinned-transitive",
-          "id": "ValenceWorks.MinimalEndpoints",
-          "version": "1.0.0"
         }
       ]
     },
@@ -17220,6 +17320,26 @@
         },
         {
           "type": "internal",
+          "id": "Elsa.Expressions",
+          "path": "essentials/src/Expressions/Elsa.Expressions/Elsa.Expressions.csproj"
+        },
+        {
+          "type": "internal",
+          "id": "Elsa.Expressions.JavaScript.Jint",
+          "path": "essentials/src/Expressions/JavaScript/Jint/Elsa.Expressions.JavaScript.Jint.csproj"
+        },
+        {
+          "type": "internal",
+          "id": "Elsa.Locking.FileSystem",
+          "path": "essentials/src/Locking/FileSystem/Elsa.Locking.FileSystem.csproj"
+        },
+        {
+          "type": "internal",
+          "id": "Elsa.Serialization.SystemText",
+          "path": "essentials/src/Serialization/SystemText/Elsa.Serialization.SystemText.csproj"
+        },
+        {
+          "type": "internal",
           "id": "Elsa.Workflows.Publishing.Api",
           "path": "essentials/src/Workflows/Publishing/Api/Elsa.Workflows.Publishing.Api.csproj"
         },
@@ -17302,6 +17422,11 @@
           "type": "internal",
           "id": "Elsa.Secrets",
           "path": "extensions/Secrets/src/Elsa.Secrets/Elsa.Secrets.csproj"
+        },
+        {
+          "type": "internal",
+          "id": "Elsa.Tasks",
+          "path": "extensions/Tasks/src/Elsa.Tasks/Elsa.Tasks.csproj"
         },
         {
           "type": "external",
@@ -25401,6 +25526,11 @@
         },
         {
           "type": "internal",
+          "id": "Elsa.Api.AspNetCore",
+          "path": "essentials/src/Api/AspNetCore/Elsa.Api.AspNetCore.csproj"
+        },
+        {
+          "type": "internal",
           "id": "Elsa.Api.Capabilities",
           "path": "essentials/src/Api/Capabilities/Elsa.Api.Capabilities/Elsa.Api.Capabilities.csproj"
         },
@@ -25455,7 +25585,7 @@
           "version": "10.0.10"
         },
         {
-          "type": "pinned-transitive",
+          "type": "external",
           "id": "ValenceWorks.MinimalEndpoints",
           "version": "1.0.0"
         }
@@ -26060,8 +26190,8 @@
         },
         {
           "type": "internal",
-          "id": "Elsa.Workflows.Runtime.Core",
-          "path": "essentials/src/Workflows/Runtime/Core/Elsa.Workflows.Runtime.Core.csproj"
+          "id": "Elsa.Persistence.Core",
+          "path": "essentials/src/Persistence/Core/Elsa.Persistence.Core.csproj"
         },
         {
           "type": "internal",
@@ -26153,13 +26283,13 @@
       "edges": [
         {
           "type": "internal",
-          "id": "Elsa.Persistence.EntityFramework",
-          "path": "essentials/src/Persistence/EntityFramework/Elsa.Persistence.EntityFramework.csproj"
+          "id": "Elsa.Persistence.Core",
+          "path": "essentials/src/Persistence/Core/Elsa.Persistence.Core.csproj"
         },
         {
           "type": "internal",
-          "id": "Elsa.Workflows.Runtime.Core",
-          "path": "essentials/src/Workflows/Runtime/Core/Elsa.Workflows.Runtime.Core.csproj"
+          "id": "Elsa.Persistence.EntityFramework",
+          "path": "essentials/src/Persistence/EntityFramework/Elsa.Persistence.EntityFramework.csproj"
         },
         {
           "type": "internal",
